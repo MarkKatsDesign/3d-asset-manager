@@ -1,12 +1,9 @@
 # Forma
 
-> **A powerful desktop application for managing and previewing 3D models locally.**
+> [!WARNING]
+> **Maintenance ended in December 2026.** Forma no longer receives bug fixes or security updates. The Windows installer and portable executable have been withdrawn. The source code and documentation remain available for reference.
 
-Built with Electron, Svelte, and Three.js for Windows 10/11.
-
-[![Download Latest Release](https://img.shields.io/github/v/release/MarkKatsDesign/3d-asset-manager?label=Download%20v1.0.0&style=for-the-badge&color=6366f1)](https://github.com/MarkKatsDesign/3d-asset-manager/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/MarkKatsDesign/3d-asset-manager/total?style=for-the-badge&color=10b981)](https://github.com/MarkKatsDesign/3d-asset-manager/releases)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F73%20Clean-success?style=for-the-badge&logo=virustotal)](https://github.com/MarkKatsDesign/3d-asset-manager/releases/latest)
+Forma is a Windows 10/11 desktop application for managing and previewing local 3D models, built with Electron, Svelte, and Three.js.
 
 ![License](https://img.shields.io/badge/license-GPL%20v3-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows-blue.svg)
@@ -109,72 +106,6 @@ _Customize the app with images or videos as backgrounds, with adjustable opacity
 | **EXR**     | `.exr`         | OpenEXR                 | ✅ Full support with rotation      |
 | **JPG/PNG** | `.jpg`, `.png` | Standard Images         | ✅ Can be used as environment maps |
 
-## Installation
-
-### 📥 Download Now
-
-**[⬇️ Download Forma v1.0.0](https://github.com/MarkKatsDesign/3d-asset-manager/releases/latest)**
-
-Choose one of the following:
-
-| File                    | Description                                                              | Recommended For             |
-| ----------------------- | ------------------------------------------------------------------------ | --------------------------- |
-| `Forma Setup 1.0.0.exe` | **Full Installer** - Installs to Program Files with Start Menu shortcuts | ✅ Most users               |
-| `Forma 1.0.0.exe`       | **Portable Version** - Run directly without installation                 | USB drives, portable setups |
-
-### Quick Install Guide
-
-**Option 1: Installer (Recommended)**
-
-1. Download `Forma Setup 1.0.0.exe` from the [releases page](https://github.com/MarkKatsDesign/3d-asset-manager/releases/latest)
-2. Run the installer
-3. Follow the installation wizard
-4. Launch from Start Menu or Desktop shortcut
-
-**Option 2: Portable**
-
-1. Download `Forma 1.0.0.exe` from the [releases page](https://github.com/MarkKatsDesign/3d-asset-manager/releases/latest)
-2. Place it in any folder (e.g., `C:\Apps\Forma\`)
-3. Double-click to run - no installation needed!
-
-### 🔒 Security
-
-**VirusTotal Verified:** Both executables have been scanned and are 100% clean (0/69 antivirus detections).
-
-- [📄 Installer Scan](https://www.virustotal.com/gui/file/acafe9af9d533986dfc0cb7c28c38f595eb5e5aa034500e3ae9603011b8f5189)
-- [📄 Portable Scan](https://www.virustotal.com/gui/file/54ccc746a9fafe2e2064a73d1d994a1d880f0588b8e807748a0211c414d92b82)
-
-**Windows SmartScreen Warning?** Since the app isn't code-signed (certificates cost $400/year), Windows may show an "Unknown publisher" warning. This is normal for open-source software. Click "More info" → "Run anyway" to proceed safely.
-
-### Prerequisites
-
-- **Windows 10/11** (64-bit)
-- ~100 MB disk space
-- 4 GB RAM minimum, 8 GB recommended
-
-### For Developers
-
-**Build from source:**
-
-```bash
-# Clone the repository
-git clone https://github.com/MarkKatsDesign/3d-asset-manager.git
-cd 3d-asset-manager/desktop
-
-# Install dependencies
-npm install
-
-# Run in development mode
-npm run dev
-```
-
-The application will launch automatically. On first run:
-
-1. Click "Manage Folders" in the top-right
-2. Select a directory containing 3D models (.glb, .obj, .fbx, .stl)
-3. Forma will automatically scan and generate thumbnails
-4. Click any asset to preview in 3D!
-
 ## Usage Guide
 
 ### Getting Started
@@ -213,11 +144,14 @@ The application will launch automatically. On first run:
 - **Custom Backgrounds** - Set images or videos as app backgrounds with opacity and blur controls
 - **View Modes** - Switch between grid view and grouped tree view
 
-## Development
+## Development (historical reference)
 
-### Build for Production
+The original Windows build used these commands from the `desktop/` directory:
 
 ```bash
+npm install
+npm run dev
+
 # Build renderer and main process
 npm run build
 
@@ -313,7 +247,7 @@ desktop/
 - **Education** - Create 3D model libraries for courses
 - **Product Design** - Manage product prototypes and variants
 
-## Roadmap
+## Original Roadmap (discontinued)
 
 - [ ] macOS and Linux support
 - [ ] Batch operations (rename, tag multiple assets)
@@ -325,15 +259,7 @@ desktop/
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-**Note**: All contributions must be licensed under GPL v3 to maintain the project's copyleft protection.
+This repository no longer accepts issues or pull requests. You can fork the source code under the GPL v3 license.
 
 ## License
 
@@ -376,19 +302,10 @@ For the complete license text, see: https://www.gnu.org/licenses/gpl-3.0.html
 
 ---
 
-## Support This Project
-
-If you find **Forma** useful and want to support its development, consider buying me a coffee or becoming a sponsor! Your support helps keep this project alive and maintained.
+## Support the Author
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/markkats)
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Sponsor%20Me-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/MarkKatsDesign)
-
-**Ways to support:**
-
-- ☕ [Buy me a coffee on Ko-fi](https://ko-fi.com/markkats) - One-time donations
-- 💝 [Become a GitHub Sponsor](https://github.com/sponsors/MarkKatsDesign) - Monthly support with exclusive benefits
-
-Every contribution, no matter how small, is greatly appreciated and helps maintain this free and open-source project!
 
 ---
 
@@ -441,7 +358,7 @@ This repository originally contained a web-based version of this 3D asset manage
 - `backend/` - PocketBase backend
 - `docs/legacy/` - Web app documentation
 
-The project has shifted focus to **Forma**, the desktop application, for better performance, privacy, and offline capabilities.
+The desktop application replaced the web version and stores its data locally in SQLite. It does not require PocketBase.
 
 ---
 
